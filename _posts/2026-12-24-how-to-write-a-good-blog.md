@@ -2,7 +2,7 @@
 title: 如何写好一篇博客
 date: 2026-12-24 14:48:00 +0800
 categories: [随笔]
-tags: [写作, 博客, 思考]
+tags: [写作]
 image:
   path: /assets/img/bg/home.webp
 excerpt: 写博客不只是整理自己知道的知识，更重要的是把自己的思考清晰地传递给读者。一篇好文章要让读者获得信息，更要让他产生认知变化。
