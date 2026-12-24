@@ -4,7 +4,8 @@ date: 2026-12-24 14:48:00 +0800
 categories: [随笔]
 tags: [写作]
 image:
-  path: /assets/img/bg/home.webp
+  path: /assets/img/posts/how-to-write-a-good-blog.jpg
+  alt: 从信息整理到思想表达
 excerpt: 写博客不只是整理自己知道的知识，更重要的是把自己的思考清晰地传递给读者。一篇好文章要让读者获得信息，更要让他产生认知变化。
 comments: false
 toc: true
